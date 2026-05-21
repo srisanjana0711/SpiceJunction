@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- LOGIN SECTION -->
+
+  <div class="login-container" id="login-container">
+
+    <h1>Admin Login</h1>
+
+    <p class="hint">
+      Test Credentials:
+      spice@junction.com / 123456
+    </p>
+
+    <div id="login-error" class="error-message"></div>
+
+    <form id="login-form">
+
+      <input
+        type="email"
+        id="admin-email"
+        placeholder="Enter Email"
+      >
+
+      <input
+        type="password"
+        id="admin-password"
+        placeholder="Enter Password"
+      >
+
+      <button type="submit">
+        Login
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- DASHBOARD -->
+
+  <div
+    class="dashboard-container"
+    id="dashboard-container"
+  >
+
+    <div class="dashboard-header">
+
+      <h1>Applications Dashboard</h1>
+
+      <button id="logout-btn">
+        Logout
+      </button>
+
+    </div>
+
+    <p id="loading-text">
+      Loading applications...
+    </p>
+
+    <p id="empty-text">
+      No applications received yet
+    </p>
+
+    <table id="applications-table">
+
+      <thead>
+
+        <tr>
+
+          <th>S.No</th>
+
+          <th>Name</th>
+
+          <th>Email</th>
+
+          <th>Phone</th>
+
+          <th>Position</th>
+
+          <th>Experience</th>
+
+          <th>Reason</th>
+
+          <th>Submitted At</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="table-body"></tbody>
+
+    </table>
+
+  </div>
+
+  <script type="module" src="admin.js"></script>
+
+</body>
+</html>
